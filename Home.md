@@ -1,4 +1,4 @@
-# <種族>
+# <[種族](https://github.com/yoshota/SW2.0/wiki/%E7%A8%AE%E6%97%8F)>
 * 人間
 * エルフ
 * ドワーフ
